@@ -1,0 +1,20 @@
+// Shared tuning for The Last Wick: world size, phase lengths, recipe costs.
+export const VIEW_WIDTH = 1280;
+export const VIEW_HEIGHT = 720;
+export const WORLD_WIDTH = 1280;
+export const WORLD_HEIGHT = 720;
+export const DAY_LENGTH_SECONDS = 75;
+export const NIGHT_LENGTH_SECONDS = 60;
+export const PLAYER_SPEED = 150;
+export const MIREHART_SPEED = 96;
+export const LANTERN_LIGHT_RADIUS = 170;
+export const GATHER_RANGE = 56;
+export const LANTERN_COST = { reed: 4, resin: 2 };
+export const SHELTER_COST = { reed: 8 };
+export const STEW_COST = { berry: 3 };
+export const START_HEALTH = 100;
+export const START_HUNGER = 100;
+export const HUNGER_DRAIN_PER_SECOND = 0.55;
+export const MIREHART_HIT_DAMAGE = 14;
+export const BERRY_HUNGER_VALUE = 18;
+export const STEW_HUNGER_VALUE = 55;
